@@ -4,7 +4,7 @@
 
 ## Estado actual
 
-**Fase:** documentación y preparación. Todavía no existe código de simulación, interfaz JavaFX ni pruebas automatizadas en el repositorio.
+**Fase:** diseño y preparación. En la última revisión del repositorio no había código de simulación, interfaz JavaFX ni pruebas automatizadas.
 
 - **Alcance:** especificación v1.2 documentada.
 - **Arquitectura:** propuesta inicial documentada.
@@ -17,7 +17,7 @@
 
 El orden general de desarrollo se consulta en el [roadmap](roadmap.md); los criterios de aceptación están en cada Issue.
 
-## Cuestiones por concretar
+## Definiciones técnicas pendientes
 
 - Versiones de herramientas, sistema de construcción y unidades/marcos de referencia.
 - Integrador numérico y tolerancias de las pruebas orbitales.
