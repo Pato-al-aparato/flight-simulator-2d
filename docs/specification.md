@@ -10,7 +10,7 @@ Simulador espacial con **física tridimensional y presentación instrumentada en
 
 La misión principal consiste en lanzar un cohete fijo de dos etapas, alcanzar una órbita terrestre baja aproximadamente circular, ejecutar el retorno y aterrizar de forma segura en cualquier punto válido de una superficie terrestre idealizada.
 
-**Nota de alcance:** la misión orbital completa es el objetivo de entrega, no una funcionalidad ya construida. Se validarán las fases por separado antes de integrarlas.
+**Nota de alcance:** la misión orbital completa es el objetivo del producto, aunque la entrega académica del 16/01/2027 contendrá únicamente las funciones implementadas y verificadas hasta esa fecha. Las restantes seguirán previstas para versiones posteriores; se validarán fases por separado antes de integrarlas.
 
 ## 2. Alcance acordado
 
@@ -36,7 +36,7 @@ La misión principal consiste en lanzar un cohete fijo de dos etapas, alcanzar u
 
 ## 3. Requisitos funcionales candidatos
 
-Los códigos siguientes son **estables para esta primera especificación**, sujetos a revisión al diseñar pruebas y arquitectura.
+Los códigos siguientes identifican los requisitos aprobados de la versión documental 1.2. Su implementación y evidencias se registran en la [matriz de trazabilidad](requirements.md); cualquier cambio de alcance requiere aprobación y entrada en [decisions.md](decisions.md).
 
 ### Física y entorno
 - **RF-01:** Actualizar posición, velocidad y aceleración tridimensionales de la nave con un paso físico controlado.
@@ -113,12 +113,14 @@ El hecho de limitar los objetivos de misión **no elimina** la necesidad de dime
 
 - **P0 — Núcleo:** física 3D, gravedad, cohete de dos etapas, empuje/consumo, control manual, navegación y telemetría básica.
 - **P1 — Integración de misión:** objetivo orbital, retorno, aterrizaje, asistencias, alertas, puntuación, Navball y representación orbital completa.
-- **P2 — Futuro:** gráficos históricos, informes extendidos, personalización, sonidos y más escenarios.
+- **P2 — Ampliaciones no comprometidas:** gráficos históricos, informes extendidos, personalización, sonidos y más escenarios.
 
-La prioridad P0/P1 es una guía de ejecución; la misión principal se mantiene como objetivo del TFC.
+La prioridad P0/P1 guía la implementación; no afirma que esas funciones estén terminadas ni garantiza su inclusión en el corte académico. Si quedan pendientes, figurarán como trabajo futuro en la memoria y continuarán en el producto.
 
 ## 8. Referencias de documentación
 
 - [Arquitectura](architecture.md)
 - [Registro de decisiones](decisions.md)
+- [Matriz de trazabilidad](requirements.md)
+- [Roadmap](roadmap.md)
 - Enunciado oficial del TFC proporcionado por el centro (archivo externo al repositorio).
