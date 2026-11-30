@@ -4,7 +4,7 @@
 > Plazo de entrega académica: **16/01/2027**.
 
 ## Estrategia
-**Una especificación estable (v1.2) y varias entregas incrementales.** Se busca llegar a la fecha académica con la versión más completa que esté realmente probada. Las características pendientes seguirán vigentes como trabajo posterior.
+**Una especificación estable (v1.2) y varias entregas incrementales.** Se busca llegar a la fecha académica con la versión más completa que esté realmente probada. Las características pendientes seguirán vigentes como trabajo posterior. Las etiquetas de versiones de software son **hitos previstos**, no versiones publicadas.
 
 | Versión de software | Objetivo | Regla de aceptación |
 | --- | --- | --- |
@@ -39,10 +39,8 @@
 ### Criterio para recortar trabajo, no el alcance
 Si H4 no está listo a tiempo, entregar la versión estable alcanzada, reflejar los RF pendientes y continuar después. No introducir automatismos ficticios para hacer pasar la misión por física correcta.
 
-## Riesgos del calendario
-- Presupuesto delta-v y combustible del descenso.
-- Maniobras orbitales manuales y retorno seguro.
-- Física rotacional/RCS y referencias para Navball.
-- Integración de componentes antes de la fecha.
+## Referencias de ejecución
 
-Registrar decisiones que modifiquen alcance en [decisions.md](decisions.md). Registrar avances reales en [progress.md](progress.md).
+- Los **riesgos técnicos vigentes** se registran en [decisions.md](decisions.md); evitar mantener un segundo listado divergente aquí.
+- Los avances comprobados y la siguiente acción se registran en [progress.md](progress.md).
+- Las tareas concretas se consultan en [GitHub Issues](https://github.com/Pato-al-aparato/flight-simulator-2d/issues).
