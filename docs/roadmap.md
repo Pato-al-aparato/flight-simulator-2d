@@ -15,7 +15,7 @@ Desarrollaremos el simulador por módulos verificables. La especificación del p
 | **Entrega académica** | Versión estable y documentada de lo que esté probado el 16/01/2027 |
 | **Continuación posterior** | Completar las funciones aprobadas que queden pendientes |
 
-Son hitos de planificación; **no** son versiones ya publicadas. El número v1.2 corresponde a la especificación, no al software.
+Los hitos no representan versiones publicadas. **v1.2** identifica la especificación aprobada, no una versión ejecutable.
 
 ## Orden de trabajo
 
