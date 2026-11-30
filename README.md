@@ -1,39 +1,41 @@
 # Flight Simulator 3D
 
-**Simulador de vuelo espacial con física tridimensional e instrumentación de cabina**, desarrollado en Java y JavaFX como proyecto final de Desarrollo de Aplicaciones Multiplataforma (DAM).
+**Simulador espacial con física tridimensional y cabina de instrumentos**, desarrollado en Java y JavaFX como proyecto final del ciclo de Desarrollo de Aplicaciones Multiplataforma (DAM).
 
-El objetivo es pilotar un cohete de dos etapas mediante instrumentos de navegación, comprender cómo afectan la gravedad, la propulsión y la orientación a su trayectoria, y completar una misión desde el lanzamiento hasta el regreso a la Tierra.
+El proyecto propone una experiencia de pilotaje basada en la instrumentación: controlar un cohete de dos etapas, interpretar sus datos de vuelo, alcanzar una órbita terrestre baja y regresar para aterrizar de forma segura.
 
-## ¿Qué podrás hacer?
+> **Estado:** diseño y preparación del desarrollo. Las características descritas son objetivos del proyecto, no funcionalidades implementadas.
 
-- **Lanzar un cohete de dos etapas:** controlar el empuje, gestionar los propelentes y realizar la separación de etapas.
-- **Navegar por el espacio:** interpretar velocidades, altitudes, apoapsis, periapsis y trayectoria orbital para alcanzar una órbita terrestre baja aproximadamente circular.
-- **Pilotar desde la instrumentación:** utilizar una **Navball**, indicadores de vuelo, paneles de sistemas y una representación 2D de la órbita.
-- **Elegir cómo pilotar:** manejar el vehículo manualmente o utilizar ayudas de estabilización, ascenso y frenado durante el aterrizaje.
-- **Regresar y aterrizar:** efectuar la maniobra de retorno, gestionar el descenso y evaluar el resultado de la misión.
+## La experiencia de vuelo
 
-La simulación utiliza un modelo físico tridimensional simplificado. Su interfaz se inspira en un cuadro de instrumentos espacial, con la información necesaria para pilotar sin una vista exterior del vehículo.
-
-> **Estado del proyecto:** fase de diseño y preparación del desarrollo. Estas funciones describen el objetivo del simulador y todavía no están implementadas.
-
-## Tecnologías
-
-| Tecnología | Función |
+| Fase | Qué hará el piloto |
 | --- | --- |
-| **Java** | Motor físico, modelo del cohete y navegación |
-| **JavaFX** | Interfaz e instrumentos |
-| **JUnit** | Pruebas automáticas |
-| **Git y GitHub** | Control de versiones y seguimiento del proyecto |
+| **Lanzamiento** | Controlar el empuje, gestionar los propelentes y separar las dos etapas. |
+| **Ascenso y órbita** | Utilizar la telemetría y los parámetros orbitales para alcanzar una órbita baja aproximadamente circular. |
+| **Navegación** | Orientar la nave con una **Navball**, consultar los sistemas y visualizar la trayectoria en un gráfico orbital 2D. |
+| **Asistencias** | Alternar el control manual con ayudas de estabilización, ascenso programado y frenado vertical durante el aterrizaje. |
+| **Retorno** | Realizar la maniobra de desorbitado, controlar el descenso y evaluar el resultado del aterrizaje. |
+
+La simulación combina **gravedad radial, propulsión, masa variable, atmósfera simplificada y control de orientación 3D**. En lugar de una cámara exterior, el vuelo se interpreta mediante instrumentos, como en una cabina digital.
+
+## Tecnologías previstas
+
+| Tecnología | Aplicación |
+| --- | --- |
+| **Java** | Modelo físico, vehículo, navegación y control |
+| **JavaFX** | Interfaz e instrumentos de vuelo |
+| **JUnit** | Pruebas automatizadas |
+| **Git y GitHub** | Versionado, documentación y seguimiento |
 
 ## Documentación
 
-Para conocer el proyecto sin revisar todos los documentos, comienza por estas referencias:
+| Si quieres conocer… | Consulta |
+| --- | --- |
+| Las funcionalidades y requisitos | [Especificación v1.2](docs/specification.md) |
+| Cómo se organiza el software | [Arquitectura](docs/architecture.md) |
+| Las etapas del desarrollo | [Plan de desarrollo](docs/roadmap.md) |
+| Qué está terminado y qué sigue | [Progreso actual](docs/progress.md) |
 
-- **[Especificación](docs/specification.md):** funcionalidades, requisitos y alcance aprobado (v1.2).
-- **[Arquitectura](docs/architecture.md):** organización técnica del simulador.
-- **[Roadmap](docs/roadmap.md):** etapas previstas hasta la entrega y desarrollo posterior.
-- **[Estado actual](docs/progress.md):** avances comprobados y siguiente tarea.
+Para profundizar: [decisiones de diseño](docs/decisions.md), [trazabilidad de requisitos](docs/requirements.md) y [tareas en GitHub Issues](https://github.com/Pato-al-aparato/flight-simulator-3D/issues). El [contexto del proyecto](docs/project-context.md) facilita retomar el trabajo con asistentes de IA.
 
-La [guía de contexto](docs/project-context.md) enlaza al resto de documentación de gestión y decisiones. Las tareas de desarrollo se organizan en [GitHub Issues](https://github.com/Pato-al-aparato/flight-simulator-3D/issues).
-
-**Entrega académica prevista:** 16 de enero de 2027. El proyecto podrá continuar evolucionando después de esa fecha.
+**Entrega académica prevista:** 16 de enero de 2027. El desarrollo podrá continuar después de esa fecha.
