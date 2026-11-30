@@ -13,7 +13,7 @@
 - Interfaz de instrumentos: **Navball**, telemetría y gráfica orbital 2D; sin vista exterior del vehículo.
 - Tierra esférica sin rotación ni relieve; fallos por condiciones críticas; pausa, 1× y 5×.
 
-Estas son referencias rápidas, **no un segundo catálogo de requisitos**. Las reglas completas y exclusiones están en la [especificación](specification.md). Las justificaciones se mantienen en [decisiones](decisions.md).
+Este resumen facilita recuperar el contexto; la [especificación](specification.md) define los requisitos completos y el [registro de decisiones](decisions.md) explica su justificación.
 
 ## Dónde consultar cada cosa
 
@@ -22,8 +22,8 @@ Estas son referencias rápidas, **no un segundo catálogo de requisitos**. Las r
 | Qué debe hacer el simulador | [Especificación](specification.md) |
 | Cómo está organizado | [Arquitectura](architecture.md) |
 | Por qué se tomó una decisión | [Decisiones](decisions.md) |
-| Qué requisito está en marcha | [Trazabilidad](requirements.md) y [Issues](https://github.com/Pato-al-aparato/flight-simulator-3D/issues) |
-| Qué haremos después | [Roadmap](roadmap.md) |
+| Qué requisitos se están desarrollando | [Trazabilidad](requirements.md) y [Issues](https://github.com/Pato-al-aparato/flight-simulator-3D/issues) |
+| Qué se ha planificado | [Roadmap](roadmap.md) |
 | Qué está realmente implementado | [Progreso](progress.md) |
 
 ## Para continuar una sesión
