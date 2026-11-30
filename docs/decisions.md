@@ -11,15 +11,15 @@
 | DEC-04 | Cohete fijo de **dos etapas separables** | Conservar el carácter del lanzamiento y eliminar el editor de vehículos |
 | DEC-05 | Motor cohete con combustible y oxidante propios | Permitir funcionamiento fuera de la atmósfera con masa variable |
 | DEC-06 | Órbitas físicas y **una sola órbita baja circular objetivo** | Conservar mecánica orbital sin multiplicar objetivos ni maniobras |
-| DEC-07 | Retorno con intervención manual y asistencia de frenado vertical | Evitar un piloto automático integral para toda la misión |
-| DEC-08 | Piloto asistido limitado a estabilización, ascenso predefinido y frenado de aterrizaje | Reducir la complejidad de guiado sin eliminar automatización |
+| DEC-07 | Desorbitado manual y asistencia de frenado vertical en el aterrizaje | Mantener el pilotaje como parte central de la misión |
+| DEC-08 | Asistencias de estabilización, ascenso predefinido y frenado vertical | Acotar la automatización a funciones concretas y verificables |
 | DEC-09 | Daños por condiciones críticas en lugar de fallos progresivos por componente | Reducir estados y dependencias de subsistemas |
 | DEC-10 | Superficie de aterrizaje esférica y uniforme, sin patas desplegables | Simplificar colisiones y geometría |
 | DEC-11 | Pausa, 1× y 5× | Reducir opciones de aceleración temporal |
 | DEC-12 | Una misión principal; sin persistencia inicial | Acotar experiencia y evitar infraestructura innecesaria |
 | DEC-13 | Instrumentos fijos y pestañas secundarias | Mantener acceso a la telemetría esencial |
 | DEC-14 | Motor físico independiente de JavaFX y pruebas JUnit | Facilitar validación y mantenimiento |
-| DEC-15 | Mantener RCS y dinámica rotacional, aerodinámica básica y Navball | Características que **no** se han simplificado o eliminado |
+| DEC-15 | Conservar RCS, dinámica rotacional, aerodinámica básica y Navball | Mantener la profundidad técnica y la identidad de la simulación |
 | DEC-16 | Aterrizaje seguro en cualquier punto válido, sin regreso obligatorio a la plataforma | Reducir exigencias de navegación y guiado territorial |
 
 ## Cambios de alcance y antecedentes
@@ -38,6 +38,6 @@
 - **R-04 (alto):** marcos de referencia y rotaciones 3D de la Navball y los controles.
 - **R-05 (alto):** seguridad en el aterrizaje con componentes verticales y horizontales de velocidad.
 
-## Regla de modificación
+## Control de cambios
 
-Cualquier ampliación debe incluir motivo, impacto en requisitos, riesgos y fecha. No presentar cambios propuestos como si ya estuvieran implementados.
+Toda modificación del alcance requiere aprobación y debe registrar fecha, motivo e impacto sobre los requisitos y riesgos. Las decisiones de diseño no constituyen evidencia de implementación.
