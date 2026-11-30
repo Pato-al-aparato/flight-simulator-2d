@@ -43,10 +43,6 @@ Se definirá un marco cartesiano inercial simplificado centrado en la Tierra (es
 
 Actualización del estado mediante un paso numérico controlado. A 5× se ejecutarán más pasos físicos por tiempo real cuando sea posible; **no** se quintuplicará sin más el tamaño del paso. El integrador concreto se elegirá tras pruebas de estabilidad orbital.
 
-## Plan de implementación
-
-El orden por dependencias y los hitos de cada versión se mantienen **únicamente** en el [roadmap](roadmap.md); este documento describe las responsabilidades y los límites entre módulos.
-
 ## Aspectos aún por diseñar
 
 - Parámetros numéricos de ambos motores y etapas.
