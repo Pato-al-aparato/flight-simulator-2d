@@ -1,6 +1,6 @@
 # Instrucciones para agentes de desarrollo
 
-Este repositorio contiene **Flight Simulator 3D**, un simulador espacial en Java/JavaFX. Leer [el contexto](docs/project-context.md) y [el progreso](docs/progress.md) al empezar una sesión; consultar la [especificación](docs/specification.md) y la Issue relacionada antes de implementar.
+Este repositorio contiene **Flight Simulator 3D**, un simulador espacial en Java y JavaFX. Antes de trabajar, leer el [contexto](docs/project-context.md) y el [progreso](docs/progress.md); para cada tarea, consultar la [especificación](docs/specification.md) y su Issue.
 
 ## Reglas
 
