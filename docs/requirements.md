@@ -50,9 +50,9 @@
 | [RNF-02](specification.md) | Testabilidad | P0 | Pendiente | [#1](https://github.com/Pato-al-aparato/flight-simulator-2d/issues/1) | — |
 | [RNF-03](specification.md) | Reproducibilidad | P0 | Pendiente | [#2](https://github.com/Pato-al-aparato/flight-simulator-2d/issues/2) | — |
 | [RNF-04](specification.md) | Estabilidad numérica | P0 | Pendiente | [#2](https://github.com/Pato-al-aparato/flight-simulator-2d/issues/2) | — |
-| [RNF-05](specification.md) | Rendimiento | P1 | Pendiente | — | — |
-| [RNF-06](specification.md) | Usabilidad | P1 | Pendiente | — | — |
-| [RNF-07](specification.md) | Portabilidad Windows | P1 | Pendiente | — | — |
+| [RNF-05](specification.md) | Rendimiento | P1 | Pendiente | [#9](https://github.com/Pato-al-aparato/flight-simulator-2d/issues/9) | — |
+| [RNF-06](specification.md) | Usabilidad | P1 | Pendiente | [#9](https://github.com/Pato-al-aparato/flight-simulator-2d/issues/9) | — |
+| [RNF-07](specification.md) | Portabilidad Windows | P1 | Pendiente | [#9](https://github.com/Pato-al-aparato/flight-simulator-2d/issues/9) | — |
 | [RNF-08](specification.md) | Documentación de unidades | P0 | Pendiente | [#1](https://github.com/Pato-al-aparato/flight-simulator-2d/issues/1) | — |
 | [RNF-09](specification.md) | Pruebas JUnit | P0 | Pendiente | [#1](https://github.com/Pato-al-aparato/flight-simulator-2d/issues/1) | — |
 
