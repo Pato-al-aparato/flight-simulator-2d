@@ -63,6 +63,6 @@
 4. Si cambia un requisito: primero decisión aprobada en [decisions.md](decisions.md), después actualización de [specification.md](specification.md) y finalmente de esta matriz.
 5. Los RF no verificados el 16/01/2027 seguirán registrados para continuar el proyecto después de la entrega.
 
-## Evidencias pendientes
+## Registro de evidencias
 
-No existe aún evidencia de implementación. Conforme se desarrollen las tareas, añadir enlaces a commits, pruebas JUnit o demostraciones reproducibles. Las tolerancias cuantitativas se definirán y justificarán antes de validar cada cálculo.
+Cuando se complete un requisito, enlazar el commit, la prueba JUnit o la demostración reproducible correspondiente. Las tolerancias numéricas deberán definirse y justificarse antes de dar por validado un cálculo.
