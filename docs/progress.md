@@ -19,7 +19,7 @@
 ### 30/11/2026 — Organización inicial
 - Revisado repositorio y documentación anterior.
 - Consolidada fuente de contexto, roadmap y matriz de trazabilidad sin redefinir el alcance.
-- Preparadas tareas iniciales en GitHub para avanzar por dependencias.
+- Creadas ocho Issues iniciales (#1–#8), con criterios de aceptación y referencias a requisitos; vinculadas en la matriz de trazabilidad.
 - **Código ejecutado:** ninguno. **Pruebas realizadas:** ninguna.
 
 ## Bloqueos / decisiones técnicas pendientes
