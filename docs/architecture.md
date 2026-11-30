@@ -4,7 +4,7 @@
 
 ## Principio rector
 
-El núcleo físico es independiente de JavaFX. La interfaz solo muestra telemetría y envía comandos; **no** calcula fuerzas ni modifica directamente el estado físico.
+El motor de simulación se mantendrá independiente de JavaFX. La interfaz enviará comandos y mostrará telemetría, pero **no calculará fuerzas ni alterará directamente el estado físico**.
 
 ## Módulos previstos
 
@@ -41,9 +41,9 @@ Se definirá un marco cartesiano inercial simplificado centrado en la Tierra (es
 
 ## Simulación temporal
 
-Actualización del estado mediante un paso numérico controlado. A 5× se ejecutarán más pasos físicos por tiempo real cuando sea posible; **no** se quintuplicará sin más el tamaño del paso. El integrador concreto se elegirá tras pruebas de estabilidad orbital.
+La simulación utilizará un paso numérico controlado. El modo 5× intentará ejecutar más pasos físicos por unidad de tiempo real, sin multiplicar por cinco el tamaño del paso; el rendimiento efectivo deberá comprobarse. El integrador se elegirá tras realizar pruebas de estabilidad orbital.
 
-## Aspectos aún por diseñar
+## Parámetros pendientes de definir
 
 - Parámetros numéricos de ambos motores y etapas.
 - Presupuesto delta-v y trayectoria viable de retorno.
