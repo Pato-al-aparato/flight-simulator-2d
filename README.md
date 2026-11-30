@@ -6,29 +6,11 @@ Proyecto final de **Desarrollo de Aplicaciones Multiplataforma (DAM)**. Simulado
 
 ## Concepto
 
-Pilotar un cohete sin una vista exterior: el usuario interpreta una **Navball**, la telemetría y los paneles orbitales para controlar una misión desde el lanzamiento hasta el aterrizaje.
+Pilotar un cohete sin vista exterior: el usuario interpreta una **Navball**, la telemetría y los indicadores orbitales para realizar un lanzamiento, alcanzar una órbita terrestre baja aproximadamente circular, efectuar el retorno y aterrizar. El modelo previsto incluye gravedad radial, atmósfera simplificada, dinámica 3D y un vehículo fijo de **dos etapas separables**.
 
-El modelo previsto incluye gravedad radial, atmósfera simplificada, dinámica de vuelo 3D, un cohete de **dos etapas**, masa variable, propulsión y navegación orbital calculada.
+El control será manual, con estabilización automática, ascenso asistido y ayuda al frenado vertical en el aterrizaje. El desorbitado requiere intervención manual; no se contempla un piloto automático orbital integral.
 
-## Misión prevista
-
-1. Preparación y lanzamiento.
-2. Ascenso atmosférico y separación de la primera etapa.
-3. Inserción en una órbita terrestre baja aproximadamente circular.
-4. Maniobra manual de retorno y descenso.
-5. Aterrizaje seguro en una superficie terrestre idealizada, con asistencia de frenado vertical.
-6. Evaluación del resultado.
-
-**Control:** manual, estabilización automática de actitud, secuencia de ascenso automática y asistencia de frenado al aterrizar. No se contempla un piloto automático orbital integral.
-
-## Alcance simplificado
-
-- Tierra esférica y sin rotación; superficie uniforme sin relieve.
-- Cohete de configuración fija y dos etapas.
-- Una órbita objetivo circular; sin cambios de plano ni encuentros orbitales.
-- Daños por condiciones críticas, sin fallos progresivos de componentes.
-- Velocidades temporales: pausa, 1× y 5×.
-- Sin escena gráfica exterior, editor de vehículos ni persistencia inicial.
+**Alcance:** Tierra esférica sin rotación ni relieve; daños por condiciones críticas; pausa, 1× y 5×; sin editor de vehículos, representación exterior ni persistencia. Para conocer las reglas y exclusiones completas, consulta la [especificación](docs/specification.md).
 
 ## Tecnologías previstas
 
@@ -52,11 +34,8 @@ Las versiones concretas y el sistema de construcción se fijarán al iniciar la 
 | [Registro de progreso](docs/progress.md) | Estado comprobado y siguiente paso |
 | [Issues](https://github.com/Pato-al-aparato/flight-simulator-2d/issues) | Tareas y criterios de aceptación |
 
-## Próximos hitos
+## Estado y siguiente tarea
 
-- [ ] Validar gravedad e integración de movimiento 3D.
-- [ ] Dimensionar el vehículo de dos etapas y verificar el presupuesto de combustible.
-- [ ] Construir navegación orbital y control manual.
-- [ ] Implementar la Navball y telemetría.
-- [ ] Integrar lanzamiento, órbita, retorno y aterrizaje.
-- [ ] Preparar pruebas y memoria académica.
+Consulta [el estado verificado](docs/progress.md) y el [roadmap](docs/roadmap.md) en lugar de mantener aquí un segundo listado de tareas. Para empezar, abre la [Issue #1](https://github.com/Pato-al-aparato/flight-simulator-2d/issues/1) (configuración Java y pruebas).
+
+**Fecha límite académica:** 16/01/2027. La especificación aprobada continuará vigente para versiones posteriores; la entrega reflejará únicamente las funciones implementadas y verificadas.
