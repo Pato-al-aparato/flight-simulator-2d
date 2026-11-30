@@ -1,47 +1,37 @@
-# Estado y seguimiento
+# Progreso del desarrollo
 
-> **Última actualización:** 30/11/2026.  
-> Este registro contiene **hechos verificables**, no una lista de funcionalidades deseadas.
+> **Última revisión:** 30/11/2026. Registrar aquí solo avances comprobados.
 
 ## Estado actual
-| Área | Estado | Evidencia |
-| --- | --- | --- |
-| Definición y alcance | Documentado | [specification.md](specification.md) v1.2 |
-| Decisiones técnicas | Documentado | [decisions.md](decisions.md) |
-| Arquitectura propuesta | Documentado, no implementado | [architecture.md](architecture.md) |
-| Matriz de requisitos | Preparada | [requirements.md](requirements.md) |
-| Código del motor físico | Pendiente | Sin código fuente en el repositorio comprobado al 30/11 |
-| Interfaz JavaFX | Pendiente | Sin código fuente en el repositorio comprobado al 30/11 |
-| Pruebas automatizadas | Pendiente | Sin pruebas en el repositorio comprobado al 30/11 |
-| Misión integrada | Pendiente | Sin implementación |
 
-## Registro de sesiones
-### 30/11/2026 — Organización inicial
-- Revisado repositorio y documentación anterior.
-- Consolidada fuente de contexto, roadmap y matriz de trazabilidad sin redefinir el alcance.
-- Creadas nueve Issues iniciales (#1–#9), con criterios de aceptación; los 32 RF y 9 RNF están vinculados en la matriz de trazabilidad.
-- **Código ejecutado:** ninguno. **Pruebas realizadas:** ninguna.
+**Fase:** documentación y preparación. Todavía no existe código de simulación, interfaz JavaFX ni pruebas automatizadas en el repositorio.
 
-## Decisiones técnicas pendientes
-1. Definir unidades, sistema de referencia y parámetros del planeta.
-2. Elegir integrador numérico tras casos de prueba.
-3. Dimensionar vehículo de dos etapas y validar delta-v (órbita + retorno + reserva de aterrizaje).
-4. Fijar umbrales de aterrizaje, limitaciones del RCS y condiciones críticas.
-5. Configurar versiones efectivas de Java/JavaFX/JUnit y sistema de construcción.
+- **Alcance:** especificación v1.2 documentada.
+- **Arquitectura:** propuesta inicial documentada.
+- **Seguimiento:** 32 requisitos funcionales y 9 no funcionales relacionados con nueve [Issues](https://github.com/Pato-al-aparato/flight-simulator-3D/issues).
+- **Implementación y pruebas:** pendientes; no hay resultados de ejecución.
 
-## Próxima acción
-**Preparar el entorno Java e implementar los tipos matemáticos y la gravedad radial**, junto con pruebas unitarias, sin construir todavía la interfaz visual final. Consultar [roadmap.md](roadmap.md) y Issues abiertos.
+## Próxima tarea
 
-## Plantilla para una nueva sesión
-```text
-Fecha:
-Objetivo/Issue:
-Archivos modificados:
-RF/RNF afectados:
-Pruebas ejecutadas y resultados:
-Decisiones nuevas (enlace):
-Bloqueos:
-Siguiente paso:
-```
+[Issue #1 — Preparar proyecto Java, JUnit y convenciones físicas](https://github.com/Pato-al-aparato/flight-simulator-3D/issues/1). Después, continuar con [Issue #2 — Matemáticas 3D y gravedad radial](https://github.com/Pato-al-aparato/flight-simulator-3D/issues/2).
 
-**Regla de cierre:** no marcar «completado» por haber escrito código; se requiere evidencia verificable (prueba o demostración reproducible).
+El orden general de desarrollo se consulta en el [roadmap](roadmap.md); los criterios de aceptación están en cada Issue.
+
+## Cuestiones por concretar
+
+- Versiones de herramientas, sistema de construcción y unidades/marcos de referencia.
+- Integrador numérico y tolerancias de las pruebas orbitales.
+- Parámetros del cohete y presupuesto de combustible para órbita, retorno y aterrizaje.
+- Límites de RCS y condiciones de aterrizaje seguro.
+
+Los riesgos y sus motivos están en [decisiones](decisions.md).
+
+## Historial
+
+| Fecha | Avance verificado |
+| --- | --- |
+| 30/11/2026 | Preparada la documentación del alcance, arquitectura y decisiones; creada la matriz de trazabilidad y las nueve Issues iniciales; revisada la organización documental. |
+
+### Cómo registrar avances
+
+Al completar una tarea, anotar brevemente **Issue**, archivos principales, pruebas ejecutadas con resultado y siguiente paso. No registrar como «verificado» algo que solo se ha redactado o generado sin pruebas.
