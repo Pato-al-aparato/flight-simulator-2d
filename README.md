@@ -46,6 +46,11 @@ Las versiones concretas y el sistema de construcción se fijarán al iniciar la 
 | [Especificación](docs/specification.md) | Alcance, requisitos funcionales y no funcionales, exclusiones y prioridades |
 | [Arquitectura](docs/architecture.md) | Módulos, responsabilidades, flujo de datos y plan técnico |
 | [Decisiones de diseño](docs/decisions.md) | Cambios aprobados, simplificaciones y riesgos pendientes |
+| [Contexto maestro](docs/project-context.md) | Guía para reanudar el proyecto sin perder decisiones |
+| [Matriz de requisitos](docs/requirements.md) | Trazabilidad de RF/RNF, tareas y evidencias |
+| [Roadmap](docs/roadmap.md) | Versiones, hitos y continuidad después del TFC |
+| [Registro de progreso](docs/progress.md) | Estado comprobado y siguiente paso |
+| [Issues](https://github.com/Pato-al-aparato/flight-simulator-2d/issues) | Tareas y criterios de aceptación |
 
 ## Próximos hitos
 
