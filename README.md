@@ -55,7 +55,3 @@ Las versiones concretas y el sistema de construcción se fijarán al iniciar la 
 - [ ] Implementar la Navball y telemetría.
 - [ ] Integrar lanzamiento, órbita, retorno y aterrizaje.
 - [ ] Preparar pruebas y memoria académica.
-
-**Entrega académica prevista:** 16 de enero de 2027.
-
-La documentación evolucionará junto al desarrollo; la memoria formal del TFC se preparará por separado según los requisitos del centro.
