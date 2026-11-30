@@ -1,47 +1,33 @@
-# Contexto maestro — Flight Simulator
+# Contexto del proyecto
 
-> **Leer primero al reanudar el proyecto.** Última revisión: 30/11/2026.  
-> **Estado comprobado del repositorio:** documentación inicial; todavía no hay código de simulación.  
-> **Especificación del producto:** v1.2. **Fecha académica:** 16/01/2027.
+**Flight Simulator 3D** es el proyecto final de DAM: un simulador espacial con física tridimensional y una cabina digital instrumentada en Java/JavaFX.
 
-## Identidad
-Simulador espacial de escritorio en Java/JavaFX con **estado físico y orientación 3D**, representado **únicamente mediante instrumentos 2D**. No habrá escena exterior con cohete o planeta en movimiento. Proyecto final de DAM y posterior evolución como proyecto de portfolio.
+**Especificación vigente:** v1.2 · **Entrega académica:** 16/01/2027. El desarrollo puede continuar después de esa fecha.
 
-## Decisiones de alcance imprescindibles
-- **3D físico, 2D visual:** sin escena exterior; Navball, telemetría, pestañas y gráfica orbital.
-- **Vehículo:** dos etapas separables con configuración fija, combustible y oxidante; control manual con dinámica angular y RCS.
-- **Misión:** órbita baja aproximadamente circular, retorno manual y aterrizaje seguro en cualquier punto de la superficie esférica.
-- **Asistencias:** estabilización, ascenso predefinido y frenado vertical; **no** piloto automático orbital integral.
-- **Simplificaciones:** Tierra sin rotación ni relieve, fallos críticos sin daño progresivo, pausa/1×/5× y sin persistencia.
+## Acuerdos esenciales
 
-Para detalles, excepciones y límites físicos, consultar la [especificación](specification.md) y el [registro de decisiones](decisions.md); no mantener aquí una segunda lista exhaustiva.
+- Cohete de configuración fija con **dos etapas**, motores, combustible y oxidante; masa variable.
+- Gravedad radial, atmósfera simplificada, navegación orbital y dinámica de orientación 3D con RCS.
+- Misión de lanzamiento, inserción en **una órbita baja aproximadamente circular**, retorno manual y aterrizaje seguro.
+- Controles manuales y tres asistencias: estabilización, ascenso predefinido y frenado vertical en aterrizaje.
+- Interfaz de instrumentos: **Navball**, telemetría y gráfica orbital 2D; sin vista exterior del vehículo.
+- Tierra esférica sin rotación ni relieve; fallos por condiciones críticas; pausa, 1× y 5×.
 
-## No confundir
-- El antiguo nombre del repositorio termina en `-2d`, **pero el modelo físico aprobado es 3D**.
-- **Especificación ≠ implementación.** No declarar funcionalidad terminada sin evidencia de prueba.
-- El plazo de entrega **no elimina** requisitos de la visión del producto: las funciones no terminadas se marcarán como pendientes y se continuarán después de la entrega.
-- El asistente debe consultar el repositorio actual antes de modificarlo y no reemplazar decisiones aprobadas sin permiso.
+Estas son referencias rápidas, **no un segundo catálogo de requisitos**. Las reglas completas y exclusiones están en la [especificación](specification.md). Las justificaciones se mantienen en [decisiones](decisions.md).
 
-## Fuentes de verdad (una por finalidad)
-1. [Especificación](specification.md): alcance, definiciones de RF/RNF y exclusiones.
-2. [Decisiones](decisions.md): motivos, versiones y cambios de alcance.
-3. [Arquitectura](architecture.md): diseño técnico previsto.
-4. [Matriz de trazabilidad](requirements.md): estado, prioridad, tarea y evidencia por requisito; **no** redefine su significado.
-5. [Roadmap](roadmap.md): orden de trabajo, entregas y dependencia entre hitos.
-6. [Progreso](progress.md): hechos comprobados, bloqueos y próxima acción.
-7. [Issues](https://github.com/Pato-al-aparato/flight-simulator-2d/issues): trabajo ejecutable, ligado a RF/RNF.
+## Dónde consultar cada cosa
 
-## Situación actual
+| Necesidad | Documento |
+| --- | --- |
+| Qué debe hacer el simulador | [Especificación](specification.md) |
+| Cómo está organizado | [Arquitectura](architecture.md) |
+| Por qué se tomó una decisión | [Decisiones](decisions.md) |
+| Qué requisito está en marcha | [Trazabilidad](requirements.md) y [Issues](https://github.com/Pato-al-aparato/flight-simulator-3D/issues) |
+| Qué haremos después | [Roadmap](roadmap.md) |
+| Qué está realmente implementado | [Progreso](progress.md) |
 
-El estado de implementación, bloqueos y siguiente paso se consulta **únicamente** en [progress.md](progress.md). Los riesgos se consultan en [decisions.md](decisions.md). No copiar aquí estados cambiantes que puedan quedarse desactualizados.
+## Para continuar una sesión
 
-## Protocolo para cada sesión
-1. Leer este archivo y [progreso](progress.md); abrir la especificación y el Issue del módulo afectado.
-2. Revisar la rama/archivos reales antes de escribir.
-3. Elegir **una tarea acotada**, con RF/RNF y prueba de aceptación.
-4. Implementar y comprobar; documentar resultados y limitaciones.
-5. Actualizar Issue y matriz de trazabilidad **solo si cambia su estado**.
-6. Si surge una decisión de alcance, solicitar aprobación y anotarla en [decisiones](decisions.md).
-7. Al cerrar sesión, actualizar [progreso](progress.md) con evidencias y siguiente paso.
+Consultar primero [progreso](progress.md) y la Issue correspondiente. Revisar el código actual antes de modificarlo y seguir las instrucciones de [AGENTS.md](../AGENTS.md).
 
-La memoria académica y el PDF oficial del centro se gestionan por separado; no reemplazar documentación académica con estos archivos.
+**Importante:** una funcionalidad planificada no se considera implementada. La memoria del TFC recogerá el estado real de la versión entregada; los requisitos pendientes seguirán vigentes para versiones posteriores.
