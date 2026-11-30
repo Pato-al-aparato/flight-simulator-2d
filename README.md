@@ -1,49 +1,61 @@
-# Flight Simulator 2D
+# Flight Simulator — Simulador espacial instrumentado
 
-Simulador espacial 2D desarrollado como proyecto final de DAM. El objetivo es construir una simulación visual sencilla pero consistente, combinando física simplificada, control manual y automático e instrumentación de vuelo.
+Proyecto final de **Desarrollo de Aplicaciones Multiplataforma (DAM)**. Simulador de vuelo espacial con **física tridimensional** y una interfaz de navegación e instrumentación **bidimensional**, desarrollada con Java y JavaFX.
 
-## Estado
+> **Estado:** fase de análisis y diseño. Las funcionalidades descritas son objetivos, no características implementadas.
 
-**En desarrollo.** Actualmente el proyecto se encuentra en fase de diseño y definición de la arquitectura inicial.
+## Concepto
 
-## Objetivos principales
+Pilotar un cohete sin una vista exterior: el usuario interpreta una **Navball**, la telemetría y los paneles orbitales para controlar una misión desde el lanzamiento hasta el aterrizaje.
 
-- Simular el movimiento de una nave en 2D.
-- Aplicar gravedad dependiente de la altitud.
-- Incorporar progresivamente velocidad, resistencia atmosférica y consumo de combustible.
-- Permitir control manual real de la nave.
-- Añadir un modo de piloto automático.
-- Representar el vuelo mediante una interfaz JavaFX inspirada en instrumentación de vuelo.
-- Completar una misión de lanzamiento, entrada en órbita simplificada y aterrizaje.
+El modelo previsto incluye gravedad radial, atmósfera simplificada, dinámica de vuelo 3D, un cohete de **dos etapas**, masa variable, propulsión y navegación orbital calculada.
+
+## Misión prevista
+
+1. Preparación y lanzamiento.
+2. Ascenso atmosférico y separación de la primera etapa.
+3. Inserción en una órbita terrestre baja aproximadamente circular.
+4. Maniobra manual de retorno y descenso.
+5. Aterrizaje seguro en una superficie terrestre idealizada, con asistencia de frenado vertical.
+6. Evaluación del resultado.
+
+**Control:** manual, estabilización automática de actitud, secuencia de ascenso automática y asistencia de frenado al aterrizar. No se contempla un piloto automático orbital integral.
+
+## Alcance simplificado
+
+- Tierra esférica y sin rotación; superficie uniforme sin relieve.
+- Cohete de configuración fija y dos etapas.
+- Una órbita objetivo circular; sin cambios de plano ni encuentros orbitales.
+- Daños por condiciones críticas, sin fallos progresivos de componentes.
+- Velocidades temporales: pausa, 1× y 5×.
+- Sin escena gráfica exterior, editor de vehículos ni persistencia inicial.
 
 ## Tecnologías previstas
 
-- Java
-- JavaFX
-- CSS
-- Git y GitHub
+- **Java** — lógica, física y navegación.
+- **JavaFX** — interfaz gráfica e instrumentos.
+- **JUnit** — pruebas de cálculos y reglas de misión.
+- **Git / GitHub** — control de versiones y documentación.
 
-## Enfoque
-
-El proyecto busca mantener un equilibrio entre tres áreas:
-
-- **Física:** suficientemente coherente para que la simulación tenga sentido, sin intentar reproducir un modelo aeroespacial real.
-- **Control:** interacción manual de la nave y automatización mediante piloto automático.
-- **Interfaz:** HUD e instrumentación visual integrados con una representación 2D del vuelo.
-
-## Roadmap inicial
-
-- [ ] Definir arquitectura de clases y responsabilidades.
-- [ ] Implementar modelo básico de nave y entorno.
-- [ ] Implementar gravedad y movimiento.
-- [ ] Crear primera visualización 2D con JavaFX.
-- [ ] Añadir control manual del motor.
-- [ ] Incorporar combustible y resistencia atmosférica.
-- [ ] Añadir piloto automático.
-- [ ] Implementar misión completa y sistema de aterrizaje.
+Las versiones concretas y el sistema de construcción se fijarán al iniciar la implementación.
 
 ## Documentación
 
-La documentación técnica y las decisiones de diseño se irán recogiendo en la carpeta `docs/`.
+| Documento | Contenido |
+| --- | --- |
+| [Especificación](docs/specification.md) | Alcance, requisitos funcionales y no funcionales, exclusiones y prioridades |
+| [Arquitectura](docs/architecture.md) | Módulos, responsabilidades, flujo de datos y plan técnico |
+| [Decisiones de diseño](docs/decisions.md) | Cambios aprobados, simplificaciones y riesgos pendientes |
 
-> El proyecto está en una fase temprana y el contenido del repositorio irá evolucionando conforme avance la implementación.
+## Próximos hitos
+
+- [ ] Validar gravedad e integración de movimiento 3D.
+- [ ] Dimensionar el vehículo de dos etapas y verificar el presupuesto de combustible.
+- [ ] Construir navegación orbital y control manual.
+- [ ] Implementar la Navball y telemetría.
+- [ ] Integrar lanzamiento, órbita, retorno y aterrizaje.
+- [ ] Preparar pruebas y memoria académica.
+
+**Entrega académica prevista:** 16 de enero de 2027.
+
+La documentación evolucionará junto al desarrollo; la memoria formal del TFC se preparará por separado según los requisitos del centro.
