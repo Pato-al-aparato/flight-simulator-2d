@@ -43,16 +43,9 @@ Se definirá un marco cartesiano inercial simplificado centrado en la Tierra (es
 
 Actualización del estado mediante un paso numérico controlado. A 5× se ejecutarán más pasos físicos por tiempo real cuando sea posible; **no** se quintuplicará sin más el tamaño del paso. El integrador concreto se elegirá tras pruebas de estabilidad orbital.
 
-## Orden de desarrollo
+## Plan de implementación
 
-1. Matemáticas, estado 3D y gravedad con JUnit.
-2. Integración y casos de prueba orbital.
-3. Motor, masa variable y separación de etapas.
-4. Dinámica de actitud, RCS y controles manuales.
-5. Atmósfera y contacto con superficie.
-6. Navegación, telemetría y primera interfaz JavaFX.
-7. Automatización limitada y secuencia de misión.
-8. Retorno, aterrizaje, resultados y pruebas de integración.
+El orden por dependencias y los hitos de cada versión se mantienen **únicamente** en el [roadmap](roadmap.md); este documento describe las responsabilidades y los límites entre módulos.
 
 ## Aspectos aún por diseñar
 
