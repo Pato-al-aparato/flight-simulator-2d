@@ -15,14 +15,14 @@
 | Pruebas automatizadas | Pendiente | Sin pruebas en el repositorio comprobado al 30/11 |
 | Misión integrada | Pendiente | Sin implementación |
 
-## Log de sesiones
+## Registro de sesiones
 ### 30/11/2026 — Organización inicial
 - Revisado repositorio y documentación anterior.
 - Consolidada fuente de contexto, roadmap y matriz de trazabilidad sin redefinir el alcance.
-- Creadas ocho Issues iniciales (#1–#8), con criterios de aceptación y referencias a requisitos; vinculadas en la matriz de trazabilidad.
+- Creadas nueve Issues iniciales (#1–#9), con criterios de aceptación; los 32 RF y 9 RNF están vinculados en la matriz de trazabilidad.
 - **Código ejecutado:** ninguno. **Pruebas realizadas:** ninguna.
 
-## Bloqueos / decisiones técnicas pendientes
+## Decisiones técnicas pendientes
 1. Definir unidades, sistema de referencia y parámetros del planeta.
 2. Elegir integrador numérico tras casos de prueba.
 3. Dimensionar vehículo de dos etapas y validar delta-v (órbita + retorno + reserva de aterrizaje).
