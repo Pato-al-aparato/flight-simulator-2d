@@ -6,9 +6,9 @@
 
 ## 1. Descripción
 
-Simulador espacial con **física tridimensional y presentación instrumentada en 2D**, implementado como aplicación de escritorio en Java y JavaFX. El usuario no ve una escena exterior ni un modelo gráfico del cohete; observa su estado mediante una Navball, telemetría y paneles de navegación.
+Aplicación de escritorio de simulación espacial en Java y JavaFX, con **física tridimensional e interfaz de instrumentos 2D**. El pilotaje se basa en una Navball, indicadores de telemetría y paneles de navegación, sin representación exterior del vehículo.
 
-La misión principal consiste en lanzar un cohete fijo de dos etapas, alcanzar una órbita terrestre baja aproximadamente circular, ejecutar el retorno y aterrizar de forma segura en cualquier punto válido de una superficie terrestre idealizada.
+La misión principal abarca el lanzamiento de un cohete de configuración fija con dos etapas, la inserción en una órbita terrestre baja aproximadamente circular, el retorno y el aterrizaje seguro sobre una superficie terrestre idealizada.
 
 **Nota de alcance:** la misión orbital completa es el objetivo del producto, aunque la entrega académica del 16/01/2027 contendrá únicamente las funciones implementadas y verificadas hasta esa fecha. Las restantes seguirán previstas para versiones posteriores; se validarán fases por separado antes de integrarlas.
 
@@ -34,9 +34,9 @@ La misión principal consiste en lanzar un cohete fijo de dos etapas, alcanzar u
 | Persistencia | Ninguna inicialmente |
 | Pruebas | JUnit: física, navegación y lógica de misión |
 
-## 3. Requisitos funcionales candidatos
+## 3. Requisitos funcionales
 
-Los códigos siguientes identifican los requisitos aprobados de la versión documental 1.2. Su implementación y evidencias se registran en la [matriz de trazabilidad](requirements.md); cualquier cambio de alcance requiere aprobación y entrada en [decisions.md](decisions.md).
+Los identificadores siguientes corresponden a los requisitos aprobados en la especificación v1.2. Su implementación y evidencias se registran en la [matriz de trazabilidad](requirements.md); cualquier cambio de alcance requiere aprobación y entrada en [decisions.md](decisions.md).
 
 ### Física y entorno
 - **RF-01:** Actualizar posición, velocidad y aceleración tridimensionales de la nave con un paso físico controlado.
@@ -82,7 +82,7 @@ Los códigos siguientes identifican los requisitos aprobados de la versión docu
 - **RF-31:** Admitir velocidad temporal normal y 5× con integración físicamente estable.
 - **RF-32:** Funcionar localmente sin cuentas, servidores ni conexión obligatoria.
 
-## 4. Requisitos no funcionales propuestos
+## 4. Requisitos no funcionales
 
 - **RNF-01 — Separación de responsabilidades:** física, vehículo, navegación, control, misión e interfaz desacoplados.
 - **RNF-02 — Testabilidad:** cálculos físicos y orbitales ejecutables sin iniciar JavaFX.
@@ -113,7 +113,7 @@ El hecho de limitar los objetivos de misión **no elimina** la necesidad de dime
 
 - **P0 — Núcleo:** física 3D, gravedad, cohete de dos etapas, empuje/consumo, control manual, navegación y telemetría básica.
 - **P1 — Integración de misión:** objetivo orbital, retorno, aterrizaje, asistencias, alertas, puntuación, Navball y representación orbital completa.
-- **P2 — Ampliaciones no comprometidas:** gráficos históricos, informes extendidos, personalización, sonidos y más escenarios.
+- **P2 — Posibles ampliaciones (fuera de la especificación actual):** gráficos históricos, informes extendidos, personalización, sonidos y más escenarios.
 
 La prioridad P0/P1 guía la implementación; no afirma que esas funciones estén terminadas ni garantiza su inclusión en el corte académico. Si quedan pendientes, figurarán como trabajo futuro en la memoria y continuarán en el producto.
 
