@@ -7,17 +7,14 @@
 ## Identidad
 Simulador espacial de escritorio en Java/JavaFX con **estado físico y orientación 3D**, representado **únicamente mediante instrumentos 2D**. No habrá escena exterior con cohete o planeta en movimiento. Proyecto final de DAM y posterior evolución como proyecto de portfolio.
 
-## Contrato de producto aprobado (resumen)
-- Tierra esférica, estática, gravedad radial y atmósfera de densidad variable.
-- Mecánica orbital calculada, con una **única órbita terrestre baja aproximadamente circular** como objetivo.
-- Cohete **fijo de dos etapas separables**, con combustible y oxidante propios y masa variable.
-- Orientación 3D, dinámica rotacional, RCS, control manual.
-- Asistencias: estabilización de actitud, secuencia automática de ascenso y frenado vertical durante el aterrizaje. **No** hay piloto automático orbital integral.
-- Retorno por maniobras manuales; aterrizaje seguro en cualquier punto de la superficie simplificada.
-- Contacto sin relieve ni tren de aterrizaje desplegable; fallos por condiciones críticas, no daño progresivo por subsistema.
-- Pantalla principal con instrumentos fijos y pestañas; Navball, telemetría y gráfica orbital 2D.
-- Un modo de misión principal; pausa, 1× y 5×; sin persistencia inicial.
-- Pruebas automáticas JUnit; motor físico independiente de JavaFX.
+## Decisiones de alcance imprescindibles
+- **3D físico, 2D visual:** sin escena exterior; Navball, telemetría, pestañas y gráfica orbital.
+- **Vehículo:** dos etapas separables con configuración fija, combustible y oxidante; control manual con dinámica angular y RCS.
+- **Misión:** órbita baja aproximadamente circular, retorno manual y aterrizaje seguro en cualquier punto de la superficie esférica.
+- **Asistencias:** estabilización, ascenso predefinido y frenado vertical; **no** piloto automático orbital integral.
+- **Simplificaciones:** Tierra sin rotación ni relieve, fallos críticos sin daño progresivo, pausa/1×/5× y sin persistencia.
+
+Para detalles, excepciones y límites físicos, consultar la [especificación](specification.md) y el [registro de decisiones](decisions.md); no mantener aquí una segunda lista exhaustiva.
 
 ## No confundir
 - El antiguo nombre del repositorio termina en `-2d`, **pero el modelo físico aprobado es 3D**.
@@ -35,10 +32,8 @@ Simulador espacial de escritorio en Java/JavaFX con **estado físico y orientaci
 7. [Issues](https://github.com/Pato-al-aparato/flight-simulator-2d/issues): trabajo ejecutable, ligado a RF/RNF.
 
 ## Situación actual
-- Documentados: concepto, arquitectura inicial, 32 RF, 9 RNF, registro de decisiones.
-- No verificado: código Java, física, interfaz, pruebas y misión (no afirmar implementación).
-- Riesgo principal: viabilidad física y energética del ciclo órbita-retorno-aterrizaje.
-- Próximo trabajo: configurar el proyecto y las pruebas; validar movimiento 3D y gravedad radial; dimensionar el vehículo antes de desarrollar automatizaciones complejas.
+
+El estado de implementación, bloqueos y siguiente paso se consulta **únicamente** en [progress.md](progress.md). Los riesgos se consultan en [decisions.md](decisions.md). No copiar aquí estados cambiantes que puedan quedarse desactualizados.
 
 ## Protocolo para cada sesión
 1. Leer este archivo y [progreso](progress.md); abrir la especificación y el Issue del módulo afectado.
