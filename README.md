@@ -1,41 +1,39 @@
-# Flight Simulator — Simulador espacial instrumentado
+# Flight Simulator 3D
 
-Proyecto final de **Desarrollo de Aplicaciones Multiplataforma (DAM)**. Simulador de vuelo espacial con **física tridimensional** y una interfaz de navegación e instrumentación **bidimensional**, desarrollada con Java y JavaFX.
+**Simulador de vuelo espacial con física tridimensional e instrumentación de cabina**, desarrollado en Java y JavaFX como proyecto final de Desarrollo de Aplicaciones Multiplataforma (DAM).
 
-> **Estado:** fase de análisis y diseño. Las funcionalidades descritas son objetivos, no características implementadas.
+El objetivo es pilotar un cohete de dos etapas mediante instrumentos de navegación, comprender cómo afectan la gravedad, la propulsión y la orientación a su trayectoria, y completar una misión desde el lanzamiento hasta el regreso a la Tierra.
 
-## Concepto
+## ¿Qué podrás hacer?
 
-Pilotar un cohete sin vista exterior: el usuario interpreta una **Navball**, la telemetría y los indicadores orbitales para realizar un lanzamiento, alcanzar una órbita terrestre baja aproximadamente circular, efectuar el retorno y aterrizar. El modelo previsto incluye gravedad radial, atmósfera simplificada, dinámica 3D y un vehículo fijo de **dos etapas separables**.
+- **Lanzar un cohete de dos etapas:** controlar el empuje, gestionar los propelentes y realizar la separación de etapas.
+- **Navegar por el espacio:** interpretar velocidades, altitudes, apoapsis, periapsis y trayectoria orbital para alcanzar una órbita terrestre baja aproximadamente circular.
+- **Pilotar desde la instrumentación:** utilizar una **Navball**, indicadores de vuelo, paneles de sistemas y una representación 2D de la órbita.
+- **Elegir cómo pilotar:** manejar el vehículo manualmente o utilizar ayudas de estabilización, ascenso y frenado durante el aterrizaje.
+- **Regresar y aterrizar:** efectuar la maniobra de retorno, gestionar el descenso y evaluar el resultado de la misión.
 
-El control será manual, con estabilización automática, ascenso asistido y ayuda al frenado vertical en el aterrizaje. El desorbitado requiere intervención manual; no se contempla un piloto automático orbital integral.
+La simulación utiliza un modelo físico tridimensional simplificado. Su interfaz se inspira en un cuadro de instrumentos espacial, con la información necesaria para pilotar sin una vista exterior del vehículo.
 
-**Alcance:** Tierra esférica sin rotación ni relieve; daños por condiciones críticas; pausa, 1× y 5×; sin editor de vehículos, representación exterior ni persistencia. Para conocer las reglas y exclusiones completas, consulta la [especificación](docs/specification.md).
+> **Estado del proyecto:** fase de diseño y preparación del desarrollo. Estas funciones describen el objetivo del simulador y todavía no están implementadas.
 
-## Tecnologías previstas
+## Tecnologías
 
-- **Java** — lógica, física y navegación.
-- **JavaFX** — interfaz gráfica e instrumentos.
-- **JUnit** — pruebas de cálculos y reglas de misión.
-- **Git / GitHub** — control de versiones y documentación.
-
-Las versiones concretas y el sistema de construcción se fijarán al iniciar la implementación.
+| Tecnología | Función |
+| --- | --- |
+| **Java** | Motor físico, modelo del cohete y navegación |
+| **JavaFX** | Interfaz e instrumentos |
+| **JUnit** | Pruebas automáticas |
+| **Git y GitHub** | Control de versiones y seguimiento del proyecto |
 
 ## Documentación
 
-| Documento | Contenido |
-| --- | --- |
-| [Especificación](docs/specification.md) | Alcance, requisitos funcionales y no funcionales, exclusiones y prioridades |
-| [Arquitectura](docs/architecture.md) | Módulos, responsabilidades, flujo de datos y plan técnico |
-| [Decisiones de diseño](docs/decisions.md) | Cambios aprobados, simplificaciones y riesgos pendientes |
-| [Contexto maestro](docs/project-context.md) | Guía para reanudar el proyecto sin perder decisiones |
-| [Matriz de requisitos](docs/requirements.md) | Trazabilidad de RF/RNF, tareas y evidencias |
-| [Roadmap](docs/roadmap.md) | Versiones, hitos y continuidad después del TFC |
-| [Registro de progreso](docs/progress.md) | Estado comprobado y siguiente paso |
-| [Issues](https://github.com/Pato-al-aparato/flight-simulator-2d/issues) | Tareas y criterios de aceptación |
+Para conocer el proyecto sin revisar todos los documentos, comienza por estas referencias:
 
-## Estado y siguiente tarea
+- **[Especificación](docs/specification.md):** funcionalidades, requisitos y alcance aprobado (v1.2).
+- **[Arquitectura](docs/architecture.md):** organización técnica del simulador.
+- **[Roadmap](docs/roadmap.md):** etapas previstas hasta la entrega y desarrollo posterior.
+- **[Estado actual](docs/progress.md):** avances comprobados y siguiente tarea.
 
-Consulta [el estado verificado](docs/progress.md) y el [roadmap](docs/roadmap.md) en lugar de mantener aquí un segundo listado de tareas. Para empezar, abre la [Issue #1](https://github.com/Pato-al-aparato/flight-simulator-2d/issues/1) (configuración Java y pruebas).
+La [guía de contexto](docs/project-context.md) enlaza al resto de documentación de gestión y decisiones. Las tareas de desarrollo se organizan en [GitHub Issues](https://github.com/Pato-al-aparato/flight-simulator-3D/issues).
 
-**Fecha límite académica:** 16/01/2027. La especificación aprobada continuará vigente para versiones posteriores; la entrega reflejará únicamente las funciones implementadas y verificadas.
+**Entrega académica prevista:** 16 de enero de 2027. El proyecto podrá continuar evolucionando después de esa fecha.
