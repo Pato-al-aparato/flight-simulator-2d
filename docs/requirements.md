@@ -4,7 +4,7 @@
 > Aquí solo se gestionan **prioridad, tareas, estado y pruebas**. No modificar la definición funcional en dos sitios.
 
 **Estados permitidos:** Pendiente · En desarrollo · En pruebas · Verificado.  
-**Estado inicial real:** todos pendientes; la documentación no equivale a implementación.  
+**Estado revisado a 30/11/2026:** todos pendientes; la documentación no equivale a implementación. Consultar [progress.md](progress.md) para actualizaciones posteriores.  
 **Evidencia:** enlace a prueba, commit o ejecución reproducible; «—» significa que no existe todavía.
 
 ## Requisitos funcionales (32)
@@ -57,11 +57,12 @@
 | [RNF-09](specification.md) | Pruebas JUnit | P0 | Pendiente | [#1](https://github.com/Pato-al-aparato/flight-simulator-2d/issues/1) | — |
 
 ## Criterio de seguimiento
-1. Una Issue puede agrupar varios requisitos si pertenecen a la misma unidad de implementación.
-2. La Issue contiene criterios de aceptación; el requisito se da por **verificado** solo cuando hay evidencia.
-3. Si una Issue se cierra sin completar todos sus requisitos, indicar los RF pendientes y no marcarlos como verificados.
+1. Una tarea de GitHub Issues puede agrupar varios requisitos si pertenecen a la misma unidad de implementación.
+2. Cada tarea contiene criterios de aceptación; el requisito se da por **verificado** solo cuando hay evidencia.
+3. Si una tarea se cierra sin completar todos sus requisitos, indicar los identificadores pendientes y no marcarlos como verificados.
 4. Si cambia un requisito: primero decisión aprobada en [decisions.md](decisions.md), después actualización de [specification.md](specification.md) y finalmente de esta matriz.
 5. Los RF no verificados el 16/01/2027 seguirán registrados para continuar el proyecto después de la entrega.
 
-## Cobertura a mejorar
-La matriz comienza con estados sin evidencias. Al comenzar desarrollo, relacionar Issues y pruebas (JUnit, pruebas manuales reproducibles). No fijar tolerancias inventadas; medir y acordar criterios cuantitativos donde sea necesario.
+## Evidencias pendientes
+
+No existe aún evidencia de implementación. Conforme se desarrollen las tareas, añadir enlaces a commits, pruebas JUnit o demostraciones reproducibles. Las tolerancias cuantitativas se definirán y justificarán antes de validar cada cálculo.
