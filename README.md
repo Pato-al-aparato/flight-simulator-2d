@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/mayor-i-banner.webp" alt="MAYOR I" width="100%">
+</p>
+
 # Flight Simulator 3D
 
 **Simulador espacial con física tridimensional y cabina de instrumentos**, desarrollado en Java y JavaFX como proyecto final del ciclo de Desarrollo de Aplicaciones Multiplataforma (DAM).
